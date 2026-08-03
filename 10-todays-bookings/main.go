@@ -3,13 +3,10 @@ package main
 import "fmt"
 
 func main() {
-	bookings := []string{
-		"09:00 小美",
-		"10:00 小花",
-		"11:00 小雅",
-	}
+	sports := []string{"深蹲 40kg", "硬舉 50kg", "臥推 30kg"}
+	sports = append(sports, "引體向上")
 
-	for _, booking := range bookings {
-		fmt.Println(booking)
+	for index, sport := range sports {
+		fmt.Println(index+1, sport)
 	}
 }
