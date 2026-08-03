@@ -3,9 +3,10 @@ package main
 import "fmt"
 
 func main() {
-	customers := []string{"小美", "小花", "小雅"}
+	sports := []string{"深蹲", "硬舉", "臥推"}
+	sports = append(sports, "引體向上")
 
-	fmt.Println("1.", customers[0])
-	fmt.Println("2.", customers[1])
-	fmt.Println("3.", customers[2])
+	for index, sport := range sports {
+		fmt.Println(index+1, sport)
+	}
 }
